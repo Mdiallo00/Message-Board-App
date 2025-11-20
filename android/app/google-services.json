@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57265941770",
+    "project_id": "mesage-board-application-hw2",
+    "storage_bucket": "mesage-board-application-hw2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57265941770:android:53003e233620f4a065def3",
+        "android_client_info": {
+          "package_name": "com.example.messageboard_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA92LpGQMT5DRk5gk-qIbieaR8UEM5Gu5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
